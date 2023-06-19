@@ -1,5 +1,3 @@
-# Exemplos
-
 Abaixo seguem alguns exemplos de arquivos de entrada para o programa:
 
 **grafo.txt**
